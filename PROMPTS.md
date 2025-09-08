@@ -295,32 +295,4 @@ High code quality standards maintained:
 
 ---
 
-## Tips for Effective Prompting
 
-1. **Be Specific**: Include exact requirements, file names, and method names
-2. **Request Quality**: Always ask for docstrings, type hints, and error handling
-3. **Iterate**: Build core features first, then enhance incrementally
-4. **Test Early**: Request tests immediately after each feature
-5. **Visual Focus**: Emphasize the pyramid display in UI prompts
-6. **Learn First**: Ask for explanations before implementation
-7. **Review Code**: Request code review and optimization suggestions
-
----
-
-## Sample Conversation Flow
-
-1. Start with understanding the game
-2. Discuss architecture without code
-3. Give structured instructions to coding agent
-4. Build core features (GameState, Player, UI)
-5. Add game controller and main loop
-6. Implement testing suite
-7. Add enhancements (AI, variations)
-8. Polish with visual improvements
-9. Document everything
-10. Optimize and refactor
-
----
-
-*Generated for Nim Game Project - Software Development Course*
-*Using Claude AI and Claude Code Agent for implementation*
